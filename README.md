@@ -59,6 +59,16 @@ Technologies I have explored through projects, coursework and hands-on labs:
 
 ## Featured Projects
 
+### [Honeynet — Intelligent Security Operations Console](https://github.com/jeremiahandrew033/Honeynet)
+
+A cybersecurity project that transforms Cowrie honeypot telemetry into correlated attack sessions, behavioral indicators, heuristic machine-learning classifications and security alerts. The React dashboard provides role-specific experiences for viewers, analysts and administrators.
+
+**Security engineering:** Argon2id password hashing, hashed session tokens, credential redaction, role-based API access and authentication regression tests.
+
+**Technologies:** Python, FastAPI, React, SQLite, Cowrie, Random Forest.
+
+[Explore architecture and setup](https://github.com/jeremiahandrew033/Honeynet#architecture-overview) · [Security controls](https://github.com/jeremiahandrew033/Honeynet#security-invariants)
+
 ### [NetSentinel — Network Security Inventory](https://github.com/jeremiahandrew033/NetSentinel)
 
 A local security lab dashboard combining a React/TypeScript frontend, FastAPI backend, optional loopback-only Nmap scanning, simulated demo data, SQLite scan history and JSON reports. Initial prototype; automated checks are configured.
