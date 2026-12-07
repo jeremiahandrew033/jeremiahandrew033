@@ -111,7 +111,9 @@ Technologies explored through projects, coursework and authorized lab exercises.
 
 <div align="center">
 
-[![GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=jeremiahandrew033&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=f0f6fc&area=true&hide_border=true)](https://github.com/jeremiahandrew033)
+<a href="https://github.com/jeremiahandrew033#contribution-calendar"><img src="https://raw.githubusercontent.com/jeremiahandrew033/jeremiahandrew033/output/contribution-activity.svg" width="100%" alt="Static GitHub contribution calendar showing daily activity intensity" /></a>
+
+[View my native GitHub contribution history](https://github.com/jeremiahandrew033#contribution-calendar)
 
 </div>
 
