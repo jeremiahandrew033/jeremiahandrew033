@@ -4,9 +4,9 @@
 
 # Hi, I'm Jeremiah Andrew 👋
 
-**Cybersecurity Enthusiast | Software Developer | B.Tech CSE (Cyber Security)**
+**Cybersecurity Engineering · Full-Stack Development · B.Tech CSE (Cyber Security)**
 
-Building software with security in mind.
+Building defensive security tools, reliable APIs and secure full-stack applications.
 
 <img src="./assets/terminal.svg" alt="Animated terminal: Build secure software. Defend systems." width="85%" />
 
@@ -17,81 +17,88 @@ Building software with security in mind.
 
 ## About Me
 
-I'm a B.Tech Computer Science and Engineering student specializing in Cyber Security. I enjoy exploring how systems work, identifying security weaknesses in authorized lab environments, and building practical software solutions.
+I'm a B.Tech Computer Science and Engineering student specializing in Cyber Security, with a practical interest in defensive security and software engineering. My projects explore security monitoring, network visibility, authentication and data-driven applications.
 
-- **Cybersecurity:** Vulnerability assessment, penetration testing, network security and web application security.
-- **Software development:** Full-stack applications, REST APIs, databases and secure authentication.
-- **Currently learning:** Secure coding, security automation and practical software engineering.
-- **Goal:** Develop reliable applications and strengthen their security from the ground up.
-
-## Tech Stack & Tools
-
-Technologies I have explored through projects, coursework and hands-on labs:
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Software Development
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### Cybersecurity & Lab Tools
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nmap](https://img.shields.io/badge/Nmap-24548A?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-3456A6?style=for-the-badge&logo=owasp&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2563EB?style=for-the-badge)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+**Career focus:** Cybersecurity / SOC engineering, backend development and secure full-stack development.
 
 ## Featured Projects
 
-### [Honeynet — Intelligent Security Operations Console](https://github.com/jeremiahandrew033/Honeynet)
+### [01 · Honeynet — Intelligent SOC Console](https://github.com/jeremiahandrew033/Honeynet)
 
-A cybersecurity project that transforms Cowrie honeypot telemetry into correlated attack sessions, behavioral indicators, heuristic machine-learning classifications and security alerts. The React dashboard provides role-specific experiences for viewers, analysts and administrators.
+[![Honeynet CI](https://github.com/jeremiahandrew033/Honeynet/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremiahandrew033/Honeynet/actions/workflows/ci.yml)
 
-**Security engineering:** Argon2id password hashing, hashed session tokens, credential redaction, role-based API access and authentication regression tests.
+Flagship cybersecurity project that converts Cowrie honeypot telemetry into correlated attack sessions, behavioral indicators, heuristic ML classifications and security alerts.
 
-**Technologies:** Python, FastAPI, React, SQLite, Cowrie, Random Forest.
+- **Security:** Argon2id password hashing, hashed session tokens, role-based API access and credential redaction.
+- **Engineering:** Incremental log ingestion, SQLite persistence, FastAPI services and role-specific React dashboards.
+- **Stack:** Python · FastAPI · React · SQLite · Cowrie · Random Forest.
 
-[Explore architecture and setup](https://github.com/jeremiahandrew033/Honeynet#architecture-overview) · [Security controls](https://github.com/jeremiahandrew033/Honeynet#security-invariants)
+[Architecture](https://github.com/jeremiahandrew033/Honeynet#architecture-overview) · [Security controls](https://github.com/jeremiahandrew033/Honeynet#security-invariants) · [Quickstart](https://github.com/jeremiahandrew033/Honeynet#quickstart)
 
-### [NetSentinel — Network Security Inventory](https://github.com/jeremiahandrew033/NetSentinel)
+### [02 · NetSentinel — Network Security Inventory](https://github.com/jeremiahandrew033/NetSentinel)
 
-A local security lab dashboard combining a React/TypeScript frontend, FastAPI backend, optional loopback-only Nmap scanning, simulated demo data, SQLite scan history and JSON reports. Initial prototype; automated checks are configured.
+[![NetSentinel CI](https://github.com/jeremiahandrew033/NetSentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremiahandrew033/NetSentinel/actions/workflows/ci.yml)
 
-**Technologies:** Python, FastAPI, React, TypeScript, Nmap, SQLite.
+Local network security lab dashboard with synthetic demo data, opt-in loopback-only Nmap scanning, SQLite scan history and JSON report export. Includes API validation, scan concurrency controls and failure recovery tests.
 
+**Stack:** Python · FastAPI · React · TypeScript · Nmap · SQLite.
 
-### [SIH-26128 — AI-Enabled Livestock Health Platform](https://github.com/jeremiahandrew033/SIH-26128)
+[Architecture](https://github.com/jeremiahandrew033/NetSentinel#architecture) · [Run locally](https://github.com/jeremiahandrew033/NetSentinel#quick-start) · [API tests](https://github.com/jeremiahandrew033/NetSentinel/blob/main/backend/test_main.py)
 
-A multidisciplinary project for livestock health surveillance and disease management. The repository combines an AI health scanner with a web platform for farmers, veterinary officers and government users.
+### [03 · Intrusence — Network Intrusion Detection](https://github.com/jeremiahandrew033/intrusence)
 
-**Project technologies:** React, TypeScript, FastAPI, Python, Supabase and computer vision.
+Defensive network-monitoring prototype combining anomaly detection, attack classification, a weighted 0–100 project risk score and a security analytics dashboard. Designed for dataset-based and synthetic lab demonstrations.
 
-**Areas of interest:** Role-based access, authentication, API integration and AI-assisted health screening.
+**Stack:** Python · FastAPI · React · SQLAlchemy · NumPy · SQLite.
 
-[Explore the repository](https://github.com/jeremiahandrew033/SIH-26128) · [Platform documentation](https://github.com/jeremiahandrew033/SIH-26128/tree/main/livestock-health-platform)
+[Project overview](https://github.com/jeremiahandrew033/intrusence) · [Risk engine](https://github.com/jeremiahandrew033/intrusence/blob/main/backend/services/risk_engine.py) · [Risk tests](https://github.com/jeremiahandrew033/intrusence/blob/main/tests/test_risk_engine.py)
 
-## What I'm Working Toward
+### [04 · SIH-26128 — AI-Enabled Livestock Health Platform](https://github.com/jeremiahandrew033/SIH-26128)
 
-- Publishing documented cybersecurity lab experiments.
-- Building Python-based security automation projects.
-- Developing secure full-stack applications.
-- Improving my understanding of application and network security.
+Multidisciplinary prototype with farmer, veterinary and government portals, JWT authentication, role-based workflows and a standalone computer-vision scanner for behavioral screening.
+
+**Stack:** React · TypeScript · FastAPI · Python · Supabase · YOLO.
+
+[Project overview](https://github.com/jeremiahandrew033/SIH-26128) · [Platform documentation](https://github.com/jeremiahandrew033/SIH-26128/tree/main/livestock-health-platform) · [Authentication tests](https://github.com/jeremiahandrew033/SIH-26128/blob/main/livestock-health-platform/backend/tests/test_auth.py)
+
+## Engineering Evidence
+
+Explore actual source and regression tests, not just technology badges.
+
+| Engineering area | Code and test evidence |
+| --- | --- |
+| Secure authentication & RBAC | [Honeynet authentication tests](https://github.com/jeremiahandrew033/Honeynet/blob/main/tests/test_auth.py) |
+| Data privacy & ingestion | [Honeynet redaction and ingestion tests](https://github.com/jeremiahandrew033/Honeynet/blob/main/tests/test_ingestion.py) |
+| API reliability & failure recovery | [NetSentinel backend tests](https://github.com/jeremiahandrew033/NetSentinel/blob/main/backend/test_main.py) |
+| Risk calculation & validation | [Intrusence risk engine tests](https://github.com/jeremiahandrew033/intrusence/blob/main/tests/test_risk_engine.py) |
+| JWT validation & authorization | [SIH-26128 authentication tests](https://github.com/jeremiahandrew033/SIH-26128/blob/main/livestock-health-platform/backend/tests/test_auth.py) |
+
+These are educational and portfolio projects; they are not claims of production certification or validated security guarantees.
+
+## Tech Stack & Tools
+
+Technologies explored through projects, coursework and authorized lab exercises.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+| Domain | Technologies & practices |
+| --- | --- |
+| Programming | Python, Java, JavaScript, TypeScript, SQL |
+| Full-stack | React, FastAPI, HTML, CSS, Tailwind CSS, REST APIs |
+| Data & ML | SQLite, Supabase, NumPy, scikit-learn |
+| Security labs | Kali Linux, Nmap, Wireshark, Burp Suite, OWASP ZAP, Metasploit, VirtualBox |
+| Engineering | Git, GitHub Actions, pytest, unittest, API regression testing |
+
+## Currently Building
+
+- **Honeynet:** Defensive telemetry pipelines, authentication tests and SOC usability.
+- **NetSentinel:** Network inventory, report reliability and security-aware API design.
+- **Learning:** Secure coding, application security, network security and test automation.
 
 ## GitHub Activity
 
@@ -101,7 +108,7 @@ A multidisciplinary project for livestock health surveillance and disease manage
 
 </div>
 
-## Contribution Snake
+### Contribution Snake
 
 <div align="center">
 <picture>
@@ -113,7 +120,9 @@ A multidisciplinary project for livestock health surveillance and disease manage
 
 ## Connect
 
-[Explore my GitHub profile](https://github.com/jeremiahandrew033) or browse my repositories to follow my learning and project work.
+[Browse my repositories](https://github.com/jeremiahandrew033?tab=repositories) · [Follow my GitHub activity](https://github.com/jeremiahandrew033)
+
+Interested in cybersecurity and software development opportunities, collaborative projects and practical learning.
 
 ---
 
