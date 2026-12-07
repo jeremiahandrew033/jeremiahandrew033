@@ -23,6 +23,13 @@ I'm a B.Tech Computer Science and Engineering student specializing in Cyber Secu
 
 ## Featured Projects
 
+<div align="center">
+<a href="https://github.com/jeremiahandrew033/Honeynet"><img src="./assets/project-honeynet.svg" width="49%" alt="Honeynet — honeypot telemetry and SOC analytics" /></a>
+<a href="https://github.com/jeremiahandrew033/NetSentinel"><img src="./assets/project-netsentinel.svg" width="49%" alt="NetSentinel — local network service discovery and reporting" /></a>
+<a href="https://github.com/jeremiahandrew033/intrusence"><img src="./assets/project-intrusence.svg" width="49%" alt="Intrusence — anomaly classification and risk analysis" /></a>
+<a href="https://github.com/jeremiahandrew033/SIH-26128"><img src="./assets/project-sih.svg" width="49%" alt="SIH-26128 — AI-assisted livestock health screening" /></a>
+</div>
+
 ### [01 · Honeynet — Intelligent SOC Console](https://github.com/jeremiahandrew033/Honeynet)
 
 [![Honeynet CI](https://github.com/jeremiahandrew033/Honeynet/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremiahandrew033/Honeynet/actions/workflows/ci.yml)
